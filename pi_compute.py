@@ -32,9 +32,12 @@ def time_func(func, n):
 #print(inside(325))
 
 
-time_func(calc_pi, 50_000_000)
+#time_func(calc_pi, 50_000_000)
 #time_func(calc_pi_paral, 20_000_000)
 
-sc.stop()
-sc = SparkContext('spark://yoga:7077')
+#sc.stop()
+#sc = SparkContext('spark://yoga:7077')
 #time_func(calc_pi_paral, 500_000_000)
+
+print(type(spark))
+print(spark)
