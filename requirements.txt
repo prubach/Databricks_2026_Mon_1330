@@ -1,9 +1,11 @@
 pyspark
 jupyter
-pandas
+pandas<3.0
 matplotlib
 scipy
 scikit-learn
 graphframes-py
 networkx
 pyvis
+pyarrow
+itables
